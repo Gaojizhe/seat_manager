@@ -4,7 +4,7 @@
 // ============================================================
 
 const QWEN_CONFIG = {
-  apiKey: 'sk-ws-H.EIYYYHX.bDLe.MEUCIQCQxX7XLV6wL-w0sOb15UTS871IrNV20W9A3fyUAN1GogIgU5_TuVAwBTt3iQaIle-y1txcGQg-nSbNwP4SSIdEzG8',
+  apiKey: '',
   baseUrl: 'https://dashscope.aliyuncs.com/compatible-mode/v1',
   model: 'qwen-plus',
   maxTokens: 1024,
